@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="No store logo">
+  <rect width="120" height="120" rx="60" fill="#ffebd5"/>
+  <path d="M35 52h50v30a4 4 0 0 1-4 4H39a4 4 0 0 1-4-4z" fill="#f96a16" opacity=".25"/>
+  <path d="M33 40h54l6 14a9 9 0 0 1-17 4 9 9 0 0 1-16 0 9 9 0 0 1-16 0 9 9 0 0 1-17-4z" fill="#f96a16"/>
+</svg>
